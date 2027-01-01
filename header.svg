@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#082F49"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E1FF" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00E1FF" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#00E1FF"/>
+    </linearGradient>
+    <style>
+      .w1 { animation: drift 9s ease-in-out infinite alternate; }
+      .w2 { animation: drift 13s ease-in-out infinite alternate-reverse; }
+      .fade { animation: fadeUp 0.9s ease-out forwards; }
+      @keyframes drift {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-60px); }
+      }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="220" rx="14" fill="url(#bg)"/>
+
+  <circle cx="980" cy="40" r="170" fill="#00E1FF" fill-opacity="0.09"/>
+  <circle cx="220" cy="190" r="140" fill="#38BDF8" fill-opacity="0.07"/>
+
+  <path class="w1" d="M-40,165 C220,120 420,210 680,155 C920,105 1080,185 1300,145 L1300,240 L-40,240 Z" fill="url(#wave1)"/>
+  <path class="w2" d="M-40,185 C260,150 500,225 780,175 C1000,135 1140,200 1300,170 L1300,240 L-40,240 Z" fill="#00E1FF" fill-opacity="0.12"/>
+
+  <g class="fade" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="96" font-size="56" font-weight="800" letter-spacing="1" fill="url(#titleGrad)">Realest_ice</text>
+    <text x="600" y="132" font-size="18" font-weight="600" letter-spacing="2.5" fill="#94A3B8">LEAD ARCHITECT &amp; DEVELOPER — TECHBROS</text>
+  </g>
+</svg>
