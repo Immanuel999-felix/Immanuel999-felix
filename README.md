@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,55:0F172A,100:00E1FF&height=210&section=header&text=Realest_ice&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Lead%20Architect%20%26%20Developer%20%E2%80%94%20TECHBROS&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+  <img src="./header.svg" width="100%" alt="Realest_ice — TECHBROS" />
 
   <p>
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=00E1FF&center=true&vCenter=true&width=580&lines=Full-Stack+Web+Engineer+(React+%2F+Node.js);Building+Techbros+Host+%26+Cloud+Infrastructure;WhatsApp+Automation+Architect+(Baileys);Port+Harcourt%2C+Nigeria+%E2%80%A2+999" alt="Typing SVG" />
@@ -44,8 +44,6 @@ Full-stack developer and systems architect based in **Port Harcourt, Nigeria**, 
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Immanuel999-felix/Immanuel999-felix/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
-<div align="center">
-  <br />
-  <sub>Built different. Built on 999. — <strong>TECHBROS</strong></sub>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E1FF,45:0F172A,100:090D16&height=110&section=footer" width="100%" />
-</div>
+---
+
+<p align="center"><sub>Built different. Built on 999. — <strong>TECHBROS</strong></sub></p>
